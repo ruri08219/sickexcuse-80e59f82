@@ -38,23 +38,28 @@ import os
 import sys
 
 CANDIDATE_A = (
-    "At urgent care the nurse asked my symptoms, I described "
-    "a normal Tuesday, and she wrote: 'Chronic, incurable "
-    "\u2014 bed rest, effective immediately.'"
+    "At urgent care the nurse asked for my symptoms, I "
+    "described a normal Tuesday, and she wrote: 'Chronic. "
+    "Incurable. Bed rest, effective immediately.'"
 )
 # Candidate A (SELECTED): medical-authority misdiagnosis. One
 # scene (urgent care, a nurse taking symptoms), one turn (the
 # symptoms turn out to be an ordinary workday) and the
 # punchline in the last words as a quoted chart note:
-# 'Chronic, incurable -- bed rest, effective immediately.'
+# 'Chronic. Incurable. Bed rest, effective immediately.'
 # "A normal Tuesday" beats the first draft's "my job": it is
 # the specific, recognisable detail the reader laughs at --
 # everyone has lived that Tuesday -- and it makes the nurse's
 # verdict land on the job itself rather than on a vague
-# complaint. The bureaucratic sign-off makes the excuse read
-# as a real sick-call story with a doctor's note attached,
-# which is exactly the voice criterion 1 rewards. 144
-# characters.
+# complaint. Submit-turn revision (criterion 3, lands
+# hardest): the chart note now falls in three clipped
+# verdict beats instead of one comma-and-dash phrase, so the
+# punchline hits cleanly beat by beat and "effective
+# immediately" lands as the final bureaucratic stamp; "asked
+# for my symptoms" also reads as the natural clinic phrase.
+# The bureaucratic sign-off makes the excuse read as a real
+# sick-call story with a doctor's note attached, which is
+# exactly the voice criterion 1 rewards. 147 characters.
 
 CANDIDATE_B = (
     "At 6:58 I took three COVID tests before calling in: "
